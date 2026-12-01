@@ -1,0 +1,73 @@
+{
+	"name": "@glorycloud/langchain",
+	"version": "0.1.0",
+	"description": "GloryCloud SERP API tools for LangChain.js: Google web, image, shopping, news and maps search",
+	"keywords": [
+		"langchain",
+		"langchainjs",
+		"tools",
+		"agent",
+		"serp",
+		"google-search",
+		"glorycloud"
+	],
+	"homepage": "https://github.com/GoProxyTeam/langchain-glorycloud#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/GoProxyTeam/langchain-glorycloud.git"
+	},
+	"bugs": {
+		"url": "https://github.com/GoProxyTeam/langchain-glorycloud/issues"
+	},
+	"license": "MIT",
+	"author": {
+		"name": "GloryCloud",
+		"email": "support@glorycloud.com"
+	},
+	"type": "module",
+	"engines": {
+		"node": ">=20"
+	},
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.cts",
+	"exports": {
+		".": {
+			"import": {
+				"types": "./dist/index.d.ts",
+				"default": "./dist/index.js"
+			},
+			"require": {
+				"types": "./dist/index.d.cts",
+				"default": "./dist/index.cjs"
+			}
+		},
+		"./package.json": "./package.json"
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "tsdown",
+		"lint": "tsc --noEmit && prettier --check .",
+		"format": "prettier --write .",
+		"test": "vitest run --exclude '**/*.int.test.ts'",
+		"test:int": "vitest run test/tools.int.test.ts",
+		"prepublishOnly": "npm run lint && npm test && npm run build"
+	},
+	"dependencies": {
+		"zod": "^4.6.7"
+	},
+	"peerDependencies": {
+		"@langchain/core": "^1.0.0"
+	},
+	"devDependencies": {
+		"@langchain/core": "1.5.1",
+		"@types/node": "22.20.7",
+		"langchain": "1.6.8",
+		"prettier": "3.6.2",
+		"tsdown": "0.23.7",
+		"typescript": "5.9.3",
+		"vitest": "5.1.2"
+	}
+}

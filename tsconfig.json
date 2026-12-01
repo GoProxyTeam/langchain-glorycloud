@@ -1,0 +1,21 @@
+{
+	"compilerOptions": {
+		"strict": true,
+		"target": "ES2022",
+		"lib": ["ES2022", "DOM"],
+		"module": "preserve",
+		"moduleResolution": "bundler",
+		"esModuleInterop": true,
+		"skipLibCheck": true,
+		"noUnusedLocals": true,
+		"noImplicitReturns": true,
+		"forceConsistentCasingInFileNames": true,
+		"isolatedModules": true,
+		"declaration": true,
+		"noEmit": true,
+		"paths": {
+			"@glorycloud/langchain": ["./src/index.ts"]
+		}
+	},
+	"include": ["src", "test", "examples", "tsdown.config.ts"]
+}
