@@ -1,6 +1,6 @@
 {
 	"name": "@glorycloud/langchain",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "GloryCloud SERP API tools for LangChain.js: Google web, image, shopping, news and maps search",
 	"keywords": [
 		"langchain",
