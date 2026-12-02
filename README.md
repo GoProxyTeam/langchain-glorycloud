@@ -1,6 +1,6 @@
 # @glorycloud/langchain
 
-LangChain.js tools for the [GloryCloud](https://www.glorycloud.com) SERP API. They let your agents search Google web pages, images, shopping results, news and maps, and use the results to answer questions or write reports.
+LangChain.js tools for the [GloryCloud](https://www.glorycloud.com/?link=935fdf) SERP API. They let your agents search Google web pages, images, shopping results, news and maps, and use the results to answer questions or write reports.
 
 ## Installation
 
@@ -12,7 +12,7 @@ Node.js 20 or later is required.
 
 ## Get an API key
 
-1. Sign up at [glorycloud.com](https://www.glorycloud.com). New accounts get $1 of free credit, enough for about 1,000 searches.
+1. Sign up at [glorycloud.com](https://www.glorycloud.com/register?link=935fdf). New accounts get $1 of free credit, enough for about 1,000 searches.
 2. In the GloryCloud dashboard, open **Settings** and copy your API key.
 3. Set it as an environment variable, or pass it as `apiKey` when you create the tools:
 
